@@ -1,0 +1,10 @@
+Time taken: 0.000582 seconds
+T_total = 4.6000 s
+Maximum Discretization Error: 2.797472e-03
+
+--- Jerk Metrics ---
+Peak Absolute Jerk (rad/s^3): J1 = 2.2735 | J2 = 4.8647 | J3 = 2.8995
+Overall Peak Absolute Jerk:   4.8647 rad/s^3
+RMS Jerk (rad/s^3):           J1 = 0.5351 | J2 = 1.2352 | J3 = 0.7154
+Overall RMS Jerk:             0.8801 rad/s^3
+
